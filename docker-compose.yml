@@ -1,0 +1,15 @@
+services:
+  server-py:
+    build:
+      context: ./server-py
+      dockerfile: Dockerfile
+    container_name: workmind-server-py
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    env_file:
+      - ./server-py/.env
+    environment:
+      NODE_ENV: production
+    volumes:
+      - ./server-py/uploads:/app/uploads

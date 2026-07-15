@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+server-py/.venv/
+venv/
+env/
+server-py/__pycache__/
+**/__pycache__/
+*.pyc
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Build output
+dist/
+dist-ssr/
+build/
+.vite/
+.coverage
+coverage/
+htmlcov/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.pid
+
+# Local databases, test caches and Python tooling
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+*.egg-info/
+.pnpm-store/
+
+# Vector DB / uploads
+frontend/chroma/
+server/uploads/*
+!server/uploads/.gitkeep
+server-py/uploads/*
+!server-py/uploads/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Certificates and private keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
